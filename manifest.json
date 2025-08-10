@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "UNC Charlotte Course Registration Helper",
+  "version": "1.0",
+  "description": "The UNC Charlotte Course Registration course registration process for students at the University of North Carolina at Charlotte. This extension simplifies the task of entering Course Registration Numbers (CRNs) for classes, making it more efficient and user-friendly.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://selfservice.uncc.edu/StudentRegistrationSsb/ssb/classRegistration/classRegistration"
+      ],
+      "js": ["register-course.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "course_registration.png",
+      "48": "course_registration.png",
+      "128": "course_registration.png"
+    }
+  },
+  "icons": {
+    "128": "All-in-C.png"
+}
+}

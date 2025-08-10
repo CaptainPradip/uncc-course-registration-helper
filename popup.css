@@ -1,0 +1,103 @@
+/* Add responsive styles for the popup */
+.popup {
+    width: 400px;
+    /* Increase the width to make the popup larger */
+    padding: 20px;
+    text-align: center;
+    margin: 10px auto;
+    background-color: #f5f5f5;
+    border: 2px solid #A49665;
+    border-radius: 10px;
+    /* Increase the border radius for rounded corners */
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+}
+h1{
+    color: #00834f;
+}
+
+/* Style the input box */
+input[type="text"] {
+    width: 95%;
+    /* Make the input box fill the available width */
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Style the Submit button */
+button#submitButton {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #A49665;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Style the helper text */
+.helper-text {
+    font-size: 12px;
+    color: #777;
+    margin-top: 0px;
+    /* Adjust the margin as needed */
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+/* Change button style on hover */
+button#submitButton:hover {
+    background-color: #005035;
+}
+
+/* Style the copyright notice */
+.copyright {
+    font-size: 12px;
+    color: #A49665;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Styling for the help icon */
+#helpIcon {
+    cursor: pointer;
+    position: absolute;  top: 20px; right: 20px;
+    width:20px ;
+    height: 20px;
+    padding: auto;
+    /* Change cursor to pointer when hovering over the icon */
+}
+
+/* Styling for the guidance div */
+.guidance {
+    display: none;
+    /* Initially hidden */
+    background-color: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    position: absolute;
+    top: 90px;
+    /* Adjust this value to position the guidance box */
+    left: 0px;
+    /* Adjust this value to position the guidance box */
+    z-index: 1;
+    text-align: left;
+}
+
+/* Show the guidance when the help icon is hovered over */
+#helpIcon:hover+.guidance {
+    display: block;
+}
+
+.info-icon {
+    cursor: pointer;
+    font-size: 20px;
+    /* Adjust the font size as needed */
+    line-height: 20px;
+    /* Adjust the line height to vertically center the "i" */
+    color: #0073e6;
+    /* Adjust the color to your preference */
+}
